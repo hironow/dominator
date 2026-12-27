@@ -26,6 +26,11 @@ multi-ecosystem-groups:
       day: "wednesday"
       time: "18:36"
       timezone: "Etc/UTC"
+    # The PR Title check rejects a title without a Conventional Commits type.
+    # This makes Dependabot write "chore(deps): Bump ...".
+    commit-message:
+      prefix: "chore"
+      include: "scope"
     open-pull-requests-limit: 5
 
 updates:
